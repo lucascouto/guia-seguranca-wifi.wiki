@@ -24,7 +24,7 @@ A segurança da rede Wi-Fi está igualmente ligada ao nome da rede, o qual tamb�
 
 Os roteadores possuem alguns recursos com objetivo proporcionar uma maior proteção à rede Wi-Fi. 
 
-O primeiro diz respeito a desabilitar a difusão (\textit{brodcast}) do (SSID), evitando que o nome da rede seja visualizado por outros dispositivos que estejam por perto. Porém, por meio de um simples ataque, um invasor pode facilmente descobrir o SSID.
+O primeiro diz respeito a desabilitar a difusão _broadcast_ do (SSID), evitando que o nome da rede seja visualizado por outros dispositivos que estejam por perto. Porém, por meio de um simples ataque, um invasor pode facilmente descobrir o SSID.
 
 O segundo recurso consiste em configurar um lista de endereços MAC no roteador. Endereço MAC é uma sequência de 12 caracteres separados de dois em dois que identifica um dispositivo na rede, tal como 00:21:EA:FB:CA:DE. Com essa medida, somente dispositivos cujo endereço MAC esteja contemplado na lista, têm acesso à rede. Entretanto, um invasor consegue facilmente copiar para o seu computador um endereço MAC da lista, conseguindo assim, obter acesso à rede.
 
