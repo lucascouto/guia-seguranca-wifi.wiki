@@ -1,1 +1,1 @@
-![Wi-Fi Security](https://s3-us-west-2.amazonaws.com/media.forumbee.com/i/37fe3fa5-be0e-458c-baba-d679f50b7442/s/0.png)
+<img src="https://s3-us-west-2.amazonaws.com/media.forumbee.com/i/37fe3fa5-be0e-458c-baba-d679f50b7442/s/0.png" alt="drawing" width="100px"/>
