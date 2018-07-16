@@ -1,1 +1,1 @@
-<img src="https://www.shareicon.net/data/128x128/2015/12/23/692105_network_512x512.png" alt="drawing" width="100px" align="right"/>
+## WiFi Home Security by Lucas Woody &copy;<img src="https://www.shareicon.net/data/128x128/2015/12/23/692105_network_512x512.png" alt="drawing" width="50px" align="right"/>
