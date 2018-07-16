@@ -1,1 +1,1 @@
-<img src="https://s3-us-west-2.amazonaws.com/media.forumbee.com/i/37fe3fa5-be0e-458c-baba-d679f50b7442/s/0.png" alt="drawing" width="100px"/>
+<img src="https://www.shareicon.net/data/128x128/2015/12/23/692105_network_512x512.png" alt="drawing" width="100px"/>
